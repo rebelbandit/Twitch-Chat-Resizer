@@ -1,6 +1,7 @@
 // ==UserScript==
 // @name         Twitch Chat Resizer
 // @match        https://www.twitch.tv/*
+// @author       rebel_bandit
 // @grant        none
 // ==/UserScript==
 
